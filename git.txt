@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "subiendo archivos"
+git branch -M main
+git remote add origin https://github.com/andresbenmo02/empe-o.git
+git push -u origin main
